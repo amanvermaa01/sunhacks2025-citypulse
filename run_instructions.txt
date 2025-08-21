@@ -1,0 +1,29 @@
+citypulse/
+├── frontend/
+│   ├── README.md
+│   ├── package.json
+│   ├── public/
+│   │   └── index.html
+│   └── src/
+│       ├── index.jsx
+│       ├── App.jsx
+│       ├── services/
+│       │   └── firebase.js
+│       ├── components/
+│       │   ├── MapView.jsx
+│       │   ├── ReportForm.jsx
+│       │   ├── Auth.jsx
+│       │   └── OfficialsDashboard.jsx
+│       └── styles/
+├── backend/
+│   ├── README.md
+│   ├── package.json
+│   └── src/
+│       ├── index.js
+│       └── firebaseAdmin.js
+├── analytics/
+│   ├── README.md
+│   ├── requirements.txt
+│   └── src/
+│       └── change_detection.py
+└── run_instructions.txt
